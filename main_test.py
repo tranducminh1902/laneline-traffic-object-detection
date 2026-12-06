@@ -66,7 +66,7 @@ def detect(cfg,opt):
         ld_model.half()  # to FP16
 
     # Load object detection model
-    od_weights = 'best _test.pt'
+    od_weights = 'best_test.pt'
     od_model = torch.hub.load('ultralytics/yolov5', 'custom', path=od_weights)  # load FP32 object_detection_model
     od_model.conf = opt.conf_thres  # confidence threshold (0-1)
     od_model.iou = opt.iou_thres  # NMS IoU threshold (0-1)

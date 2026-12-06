@@ -1,4 +1,3 @@
-scipy
 tqdm
 yacs
 Cython
@@ -13,3 +12,6 @@ seaborn
 prefetch_generator
 imageio
 scikit-learn
+torch
+torchvision
+tensorflow
